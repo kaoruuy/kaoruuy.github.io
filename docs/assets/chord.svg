@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="338" viewBox="0 0 216 169">
+  <rect width="216" height="169" rx="5" fill="#f0f2f6"/>
+  <g stroke="#75777b" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M34 30h65a7 7 0 0 1 7 7v28a7 7 0 0 1-7 7H68L51 84V72H34a7 7 0 0 1-7-7V37a7 7 0 0 1 7-7Z" fill="#fff"/>
+    <path d="M105 67h71a7 7 0 0 1 7 7v30a7 7 0 0 1-7 7h-9v11l-18-11h-44a7 7 0 0 1-7-7V74a7 7 0 0 1 7-7Z" fill="#d4d6da"/>
+    <path d="M42 46h47M42 55h32M139 82h27m-27 10h21" fill="none" stroke-linecap="round"/>
+    <rect x="108" y="80" width="23" height="16" rx="5" fill="#f2f4f8"/>
+    <path d="M119.5 80v-5" fill="none"/>
+  </g>
+  <g fill="#5e6064"><circle cx="115" cy="88" r="1.5"/><circle cx="124" cy="88" r="1.5"/></g>
+  <path d="M0 133h216" stroke="#d5d7db"/>
+  <text x="108" y="155" fill="#47494d" font-size="12" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">Human–robot dialogue</text>
+</svg>

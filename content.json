@@ -1,0 +1,152 @@
+{
+  "publicUrl": "",
+  "experience": [
+    {
+      "group": "Research",
+      "items": [
+        {
+          "period": "2026",
+          "title": "Robotics Institute Summer Scholar and Research Intern",
+          "organization": "Momentum Robotics Lab, Carnegie Mellon University",
+          "description": "I developed ReFineGrasp during RISS and an extended internship, integrating an xArm, an INSPIRE hand, and a ZED camera to study how touch can refine visual estimates before a robot grasps a delicate object."
+        },
+        {
+          "period": "Apr 2025 – Mar 2026",
+          "title": "CHORD (Collaborative Home-Robot Dialogue)",
+          "organization": "LLMATCH Program, The University of Tokyo · Keio University",
+          "description": "I built a home-robot dialogue simulator and conducted a user study comparing task-oriented, empathetic, and small-talk dialogue."
+        }
+      ]
+    },
+    {
+      "group": "Robotics and technical work",
+      "items": [
+        {
+          "period": "Nov 2025 – May 2026",
+          "title": "Imitation learning with SO-ARM101",
+          "description": "I built a teleoperation system to record manipulation demonstrations and implemented PyTorch policies that learned to pick and place objects."
+        },
+        {
+          "period": "Oct 2025 – May 2026",
+          "title": "Unitree G1 humanoid robot demonstrator",
+          "description": "I operated the Unitree G1 humanoid robot during public demonstrations.",
+          "organization": "EmplifAI"
+        },
+        {
+          "period": "Apr – Oct 2025",
+          "title": "PreserVEG",
+          "description": "I modeled nisin diffusion and binding in Python to study how pH and temperature affect food preservation.",
+          "organization": "iGEM Japan sci-net"
+        },
+        {
+          "period": "Nov 2024 – Sep 2025",
+          "title": "NHK Student Robot Contest and Catch Robocon",
+          "description": "I developed ROS 2 navigation and control for a mobile robot and combined object detection with depth sensing to guide pick-and-place tasks.",
+          "organization": "Keio Robotics Association"
+        },
+        {
+          "period": "Dec 2024 – Apr 2025",
+          "title": "Basketball strategy with reinforcement learning",
+          "description": "I trained a basketball agent using Unity ML-Agents and PyTorch, with rewards for cooperative positioning and efficient scoring.",
+          "organization": "LLMATCH Program, The University of Tokyo"
+        }
+      ]
+    },
+    {
+      "group": "Teaching and service",
+      "items": [
+        {
+          "period": "Sep – Oct 2026",
+          "title": "Student volunteer",
+          "description": "I served as a room monitor at the conference.",
+          "organization": "IROS 2026 · Pittsburgh"
+        },
+        {
+          "period": "Mar 2026 – present",
+          "title": "Programming instructor and teaching assistant",
+          "description": "I teach programming and support AI workshops for Keio’s affiliated schools. In May 2026, I co-taught a two-session introduction to Unity and C#.",
+          "organization": "Keio AIC"
+        },
+        {
+          "period": "Mar 2025",
+          "title": "Teaching assistant",
+          "description": "I assisted with the “IoT Programming with AI” course.",
+          "organization": "Keio AIC"
+        },
+        {
+          "period": "Sep 2024 – present",
+          "title": "Science inquiry mentor",
+          "description": "I mentor elementary and junior high school students who use systems and design thinking to investigate questions in their communities.",
+          "organization": "KEIO WIZARD GLOCAL, Keio University"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "month": "2026-10",
+      "text": "Our ReFineGrasp poster was on the program for the IROS 2026 workshop “Enhancing Dexterous Manipulation Through Haptic Feedback.”"
+    },
+    {
+      "month": "2026-08",
+      "text": "Presented my research at the RISS final poster session at Carnegie Mellon University."
+    },
+    {
+      "month": "2026-06",
+      "text": "Joined the Momentum Robotics Lab at Carnegie Mellon University through the RISS program."
+    }
+  ],
+  "publications": [
+    {
+      "title": "ReFineGrasp: Visual-Tactile Property Refinement for Adaptive Grasping of Delicate Objects",
+      "authors": [
+        "Kaoru Yoshida",
+        "Uksang Yoo",
+        "Yuemin Mao",
+        "Jeffrey Ichnowski"
+      ],
+      "kind": "Workshop poster",
+      "venue": "IROS 2026 Workshop on Enhancing Dexterous Manipulation Through Haptic Feedback",
+      "links": [
+        {
+          "label": "Poster abstract",
+          "url": "https://hapticsworkshop.github.io/IROSHapticsWorkshop/accepted-posters/b06-refinegrasp/",
+          "icon": "file-text"
+        },
+        {
+          "label": "Research video",
+          "url": "https://www.youtube.com/watch?v=MnFA72Eoil0",
+          "icon": "play-circle"
+        }
+      ]
+    },
+    {
+      "title": "CHORD: Measuring Effects of Dialogue Styles on Rapport and Task Performance in LLM-equipped Home Robots",
+      "authors": [
+        "Kaoru Yoshida",
+        "Takumi Yamamoto",
+        "Yohei Kobashi",
+        "Yuta Sugiura"
+      ],
+      "kind": "Poster presentation in Japanese",
+      "venue": "IPSJ Interaction 2026 · March 2026",
+      "links": [
+        {
+          "label": "Proceedings",
+          "url": "https://www.interaction-ipsj.org/proceedings/2026/data/bib/3P87.html",
+          "icon": "book"
+        },
+        {
+          "label": "PDF (Japanese)",
+          "url": "https://www.interaction-ipsj.org/proceedings/2026/data/pdf/3P87.pdf",
+          "icon": "file-earmark-pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/kochamii-312/chord",
+          "icon": "code-slash"
+        }
+      ]
+    }
+  ]
+}
