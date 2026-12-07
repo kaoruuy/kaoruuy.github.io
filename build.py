@@ -77,7 +77,8 @@ def news_list(items):
         month = date.fromisoformat(item["month"] + "-01")
         months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
         label = f"{months[month.month - 1]} {month.year}"
-        rows.append(f'<li><time datetime="{escape(item["month"])}">{label}</time>'
+        note = f'<small>{escape(item["dateNote"])}</small>' if item.get("dateNote") else ""
+        rows.append(f'<li><time datetime="{escape(item["month"])}">{label}{note}</time>'
                     f'<span>{escape(item["text"])}</span></li>')
     return '<ul class="news">' + "\n".join(rows) + '</ul>' if rows else ""
 
