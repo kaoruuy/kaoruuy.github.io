@@ -85,7 +85,7 @@
   "news": [
     {
       "month": "2026-10",
-      "text": "Our ReFineGrasp poster was on the program for the IROS 2026 workshop “Enhancing Dexterous Manipulation Through Haptic Feedback.”"
+      "text": "Served as a student volunteer at IROS 2026 in Pittsburgh and presented our ReFineGrasp poster at the workshop “Enhancing Dexterous Manipulation Through Haptic Feedback.”"
     },
     {
       "month": "2026-08",
@@ -94,6 +94,10 @@
     {
       "month": "2026-06",
       "text": "Joined the Momentum Robotics Lab at Carnegie Mellon University through the RISS program."
+    },
+    {
+      "month": "2026-03",
+      "text": "Presented our CHORD poster on dialogue styles for home robots at IPSJ Interaction 2026 in Japan."
     }
   ],
   "publications": [
@@ -112,11 +116,6 @@
           "label": "Poster abstract",
           "url": "https://hapticsworkshop.github.io/IROSHapticsWorkshop/accepted-posters/b06-refinegrasp/",
           "icon": "file-text"
-        },
-        {
-          "label": "Research video",
-          "url": "https://www.youtube.com/watch?v=MnFA72Eoil0",
-          "icon": "play-circle"
         }
       ]
     },

@@ -108,11 +108,11 @@ def build():
         ("Email", "mailto:kaoru.yoshida@keio.jp", "envelope"),
         ("GitHub", "https://github.com/kaoruuy", "github"),
         ("LinkedIn", "https://linkedin.com/in/kaoruyoshida6", "linkedin"),
-        ("Google Scholar (search for Kaoru Yoshida)", "https://scholar.google.com/scholar?q=author%3A%22Kaoru+Yoshida%22+robot", "mortarboard-fill"),
+        # ("Google Scholar", "https://scholar.google.com/citations?user=PROFILE_ID", "mortarboard-fill"),
         ("X", "https://x.com/kaoruu_y", "twitter-x"),
     ]
     result = template.substitute(
-        cv='<a class="cv-link" href="assets/cv.pdf">CV (PDF)</a>' if (ASSETS / "cv.pdf").is_file() else "",
+        cv='<a class="cv-link" href="assets/Kaoru_Yoshida_CV.pdf">CV (PDF)</a>' if (ASSETS / "Kaoru_Yoshida_CV.pdf").is_file() else "",
         css_version=hashlib.sha256((ASSETS / "site.css").read_bytes()).hexdigest()[:12],
         navigation_version=hashlib.sha256((ASSETS / "navigation.js").read_bytes()).hexdigest()[:12],
         portrait=portrait, social=social_metadata(data["publicUrl"]),
