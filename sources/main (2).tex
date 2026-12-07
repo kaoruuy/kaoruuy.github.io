@@ -1,0 +1,125 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[left=14mm,right=14mm,top=16mm,bottom=16mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage[none]{hyphenat}
+\usepackage{xcolor}
+\usepackage[normalem]{ulem}
+\newcommand{\cvlink}[2]{\href{#1}{\uline{#2}}}
+\definecolor{accent}{HTML}{17324D}
+\definecolor{linkblue}{HTML}{1154CC}
+\hypersetup{colorlinks=true,urlcolor=linkblue,linkcolor=linkblue}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.10}
+\raggedbottom
+\setlist[itemize]{leftmargin=1.25em,itemsep=4pt,topsep=4pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{1pt}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\newcommand{\entry}[4]{\par\addvspace{8pt}\Needspace{5\baselineskip}\textbf{#1}\hfill\textbf{#2}\\[1pt]\textit{#3}\hfill\textit{#4}\par}
+\newcommand{\project}[2]{\par\addvspace{8pt}\Needspace{4\baselineskip}\textbf{#1}\hfill\textbf{#2}\par}
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Kaoru Yoshida}\\[2pt]
+Tokyo, Japan \;|\; +81 70-4286-4557 \;|\;
+\cvlink{mailto:kaoru.yoshida@keio.jp}{kaoru.yoshida@keio.jp}\\[-1pt]
+\cvlink{https://github.com/kaoruuy}{github.com/kaoruuy} \;|\;
+\cvlink{https://linkedin.com/in/kaoruyoshida6}{linkedin.com/in/kaoruyoshida6}
+\end{center}
+\vspace{-5pt}
+
+\section*{Education}
+\entry{Keio University}{Apr. 2024 -- Mar. 2028 (expected)}{Bachelor's degree in Information and Computer Science; GPA: 3.06/4.00}{Kanagawa, Japan}
+\begin{itemize}
+  \item Relevant Coursework: Visual Computing, Pattern Information Processing, Machine Learning, Data Analysis.
+  \item Additional coursework in deep learning, AI engineering, physical AI, and large language models, Matsuo-Iwasawa Lab, The University of Tokyo (2024--2025).
+  \item Affiliation: \cvlink{https://docs.google.com/presentation/d/1lkxXNFbShSp8cBn2PUqqlKzXMQRUhLx5/edit?usp=sharing\&ouid=116640422115762945886\&rtpof=true\&sd=true}{Keio Robotics Association}.
+\end{itemize}
+
+\section*{Research Experience}
+\entry{\cvlink{https://riss.ri.cmu.edu/}{Robotics Institute Summer Scholar (RISS)} and Research Intern}{Jun. 2026 -- Present}{Momentum Robotics Lab, Carnegie Mellon University Robotics Institute}{Pittsburgh, PA}
+\begin{itemize}
+  \item Developed \textit{ReFineGrasp} under Prof. Jeffrey Ichnowski. The robot uses a vision-language model's confidence to decide which object properties to check by touch before choosing how firmly to grasp. \cvlink{https://youtu.be/MnFA72Eoil0?si=wtmQRVW4JfM9kXBG}{[Research video]}
+  \item Integrated an xArm, an INSPIRE dexterous hand, and a ZED camera to evaluate estimates of mass, friction, and compliance across nine object/state categories. In grasp trials across six objects, the robot succeeded in 11 of 18 trials with selective tactile exploration and 6 of 18 with vision alone.
+\end{itemize}
+
+\entry{CHORD (Collaborative Home-Robot Dialogue)}{Apr. 2025 -- Mar. 2026}{LLMATCH Program, The University of Tokyo; Keio University}{Japan}
+\begin{itemize}
+  \item Built an LLM-driven simulator for household robots with Python, Streamlit, and GPT-4o-mini; conducted a user study ($N=9$) comparing task-oriented, empathetic, and small-talk dialogue using trust, NASA-TLX, and Godspeed measures. \cvlink{https://github.com/kochamii-312/chord.git}{[Source code]}
+  \item The empathetic dialogue condition had the highest average ratings for trust and perceived intelligence.
+\end{itemize}
+
+\section*{Publications and Presentations}
+\begin{itemize}
+  \item \textbf{Kaoru Yoshida}, \cvlink{https://scholar.google.com/citations?hl=en\&user=0bnaVQ8AAAAJ}{Uksang Yoo}, \cvlink{https://scholar.google.com/citations?hl=en\&user=eNF9ijoAAAAJ}{Yuemin Mao}, \cvlink{https://scholar.google.com/citations?user=7CKFg9EAAAAJ}{Jeffrey Ichnowski}, ``\cvlink{https://hapticsworkshop.github.io/IROSHapticsWorkshop/accepted-posters/b06-refinegrasp/}{ReFineGrasp: Visual-Tactile Property Refinement for Adaptive Grasping of Delicate Objects},'' \textit{IROS 2026 Workshop on Enhancing Dexterous Manipulation Through Haptic Feedback} (poster)
+  \item \textbf{Kaoru Yoshida}, \cvlink{https://scholar.google.co.jp/citations?user=utOvPQEAAAAJ\&hl=ja\&oi=ao}{Takumi Yamamoto}, \cvlink{https://scholar.google.co.jp/citations?hl=ja\&user=v4ZCPqgAAAAJ}{Yohei Kobashi}, and \cvlink{https://lclab.org/people/yutasugiura}{Yuta Sugiura}. ``CHORD: Measuring Effects of Dialogue Styles on Rapport and Task Performance in LLM-equipped Home Robots.'' \textit{Interaction 2026}, poster presentation in Japanese, Mar. 2026. \cvlink{https://docs.google.com/presentation/d/1IbAeb9-qw2laW8oU9m3St6CbxkptiizhBIa8BLYgwXA/edit?usp=sharing}{[English poster]}
+\end{itemize}
+
+\section*{Robotics and Technical Experience}
+\project{SO-ARM101 Imitation Learning}{Nov. 2025 -- May 2026}
+\begin{itemize}
+  \item Built a master-slave teleoperation system for collecting manipulation demonstrations and implemented PyTorch imitation-learning policies for autonomous pick-and-place.
+\end{itemize}
+
+\entry{Unitree G1 Humanoid Robot Demonstrator}{Oct. 2025 -- May 2026}{\cvlink{https://emplif.ai/}{EmplifAI}}{Japan}
+\begin{itemize}
+  \item Operated the Unitree G1 in public demonstrations.
+\end{itemize}
+
+\project{\cvlink{https://official-robocon.com/gakusei/}{NHK Robocon} and \cvlink{https://catchrobo.net/}{Catch Robocon} 2025 -- \cvlink{https://docs.google.com/presentation/d/1lkxXNFbShSp8cBn2PUqqlKzXMQRUhLx5/edit?usp=sharing\&ouid=116640422115762945886\&rtpof=true\&sd=true}{Keio Robotics Association}}{Nov. 2024 -- Sep. 2025}
+\begin{itemize}
+  \item Developed ROS 2 navigation and control for a custom mobile robot using Dynamixel actuators.
+  \item Integrated YOLOv8 object detection and 6D pose estimation with RealSense depth and point-cloud data; optimized manipulator trajectories for precise pick-and-place.
+\end{itemize}
+
+\project{\cvlink{https://2025.igem.wiki/japan-scinet/}{PreserVEG} -- \cvlink{https://teams.igem.org/5702}{iGEM Japan sci-net}}{Apr. 2025 -- Oct. 2025}
+\begin{itemize}
+  \item Modeled nisin diffusion and binding dynamics in Python to evaluate preservation efficacy across pH and temperature conditions.
+\end{itemize}
+
+\project{Basketball Strategy via Reinforcement Learning}{Dec. 2024 -- Apr. 2025}
+\textit{LLMATCH Program, The University of Tokyo}\par
+\begin{itemize}
+  \item Developed a reinforcement learning agent using Unity ML-Agents and PyTorch, with rewards for cooperative positioning and efficient scoring in a basketball simulation.
+\end{itemize}
+
+\section*{Teaching, Leadership, and Service}
+\entry{Student Volunteer}{Sep. -- Oct. 2026}{IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}{Pittsburgh, PA}
+
+\entry{Programming Instructor and Teaching Assistant}{Mar. 2026 -- Present}{\cvlink{https://aic.keio.ac.jp/en/}{AI and Advanced Programming Consortium (AIC)}, Keio University}{Kanagawa, Japan}
+\begin{itemize}
+  \item Teach programming and support AI workshops as an intern on the team serving Keio's affiliated schools.
+  \item Co-taught a two-session \cvlink{https://aic.keio.ac.jp/session_post/unity-game/}{introductory Unity game-development workshop} in May 2026, covering Unity basics, C\# scripting, and user interfaces.
+\end{itemize}
+
+\entry{Teaching Assistant -- \cvlink{https://aic.keio.ac.jp/report_post/iotprogrammingwithai-activity-repor/}{IoT Programming with AI}}{Mar. 2025}{\cvlink{https://aic.keio.ac.jp/en/}{AI and Advanced Programming Consortium (AIC)}, Keio University}{Kanagawa, Japan}
+
+\entry{Mentor}{Sep. 2024 -- Present}{\cvlink{https://www.tonomachi-wb.jp/juniordoctor/}{KEIO WIZARD GLOCAL}, Keio University}{Kanagawa, Japan}
+\begin{itemize}
+  \item Mentor elementary and junior high school students in a science inquiry program that uses systems and design thinking to connect local questions with global challenges.
+\end{itemize}
+
+\section*{Awards and Activities}
+\begin{itemize}
+  \item \textbf{Gold Medal}, iGEM 2025, International Genetically Engineered Machine Competition, Oct. 2025.
+  \item Participant, \cvlink{https://sjec.stanford.edu/}{Stanford Japan Exchange Conference}, Feb. 2025.
+  \item Panelist, \cvlink{https://www.link-j.org/event/post-4365.html?utm_source=chatgpt.com}{JST COI-NEXT Kickoff Symposium}, Keio University, Mar. 2022
+\end{itemize}
+
+\section*{Skills and Languages}
+\begin{itemize}
+  \item \textbf{Programming:} C, Python.
+  \item \textbf{Robotics:} ROS 2, robot teleoperation, dexterous hand control, tactile data collection.
+  \item \textbf{Perception and Learning:} RGB-D sensing, 6D pose estimation, object detection (YOLOv8), imitation learning, reinforcement learning.
+  \item \textbf{Tools and Frameworks:} PyTorch, Unity ML-Agents, Git.
+  \item \textbf{Languages:} Japanese (native), English (working proficiency).
+\end{itemize}
+
+\end{document}
